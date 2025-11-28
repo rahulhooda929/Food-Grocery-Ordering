@@ -1,0 +1,7 @@
+{
+  "name": "FreshPick Voice Grocer",
+  "description": "A conversational voice agent for grocery ordering powered by Gemini 2.5 Live API. Shop, manage cart, and place orders using natural language.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
